@@ -1,0 +1,101 @@
+/* Hero Section */
+.hero-section {
+  height: 100vh;
+  background: linear-gradient(120deg, #bee035, #a27bff);
+  animation: backgroundShift 6s infinite alternate;
+}
+
+@keyframes backgroundShift {
+  0% { background-position: left; }
+  100% { background-position: right; }
+}
+
+.animate-fade {
+  opacity: 0;
+  animation: fadeIn 2s ease forwards;
+}
+
+.animate-slide {
+  opacity: 0;
+  transform: translateY(30px);
+  animation: slideIn 1.5s ease forwards;
+  animation-delay: 0.5s;
+}
+
+@keyframes fadeIn {
+  to { opacity: 1; }
+}
+
+@keyframes slideIn {
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Hover glow effect */
+.hover-glow:hover {
+  background-color: #ffffff;
+  box-shadow: 0 8px 20px rgba(108, 99, 255, 0.2);
+  transition: all 0.3s ease-in-out;
+  transform: scale(1.02);
+}
+body.dark-mode {
+  background-color: #121212;
+  color: #f1f1f1;
+}
+body.dark-mode .navbar {
+  background-color: #1f1f1f !important;
+}
+body.dark-mode .bg-light {
+  background-color: #2a2a2a !important;
+}
+body.dark-mode .feature-box {
+  background-color: #333;
+  color: #ddd;
+}
+
+.hero-section {
+  height: 100vh;
+  background: linear-gradient(120deg, #4ec6e8, #a27bff);
+  animation: backgroundShift 6s infinite alternate;
+}
+
+@keyframes backgroundShift {
+  0% { background-position: left; }
+  100% { background-position: right; }
+}
+
+.animate-fade {
+  opacity: 0;
+  animation: fadeIn 2s ease forwards;
+}
+
+.animate-slide {
+  opacity: 0;
+  transform: translateY(30px);
+  animation: slideIn 1.5s ease forwards;
+  animation-delay: 0.5s;
+}
+
+@keyframes fadeIn {
+  to { opacity: 1; }
+}
+@keyframes slideIn {
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.hover-glow:hover {
+  background-color: #ffffff;
+  box-shadow: 0 8px 20px rgba(108, 99, 255, 0.2);
+  transition: all 0.3s ease-in-out;
+  transform: scale(1.02);
+}
+
+.fade-in-section {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 1s ease, transform 1s ease;
+}
+
+.fade-in-section.visible {
+  opacity: 1;
+  transform: none;
+}
